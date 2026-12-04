@@ -154,16 +154,6 @@ Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma
 
 ---
 
-## 🚀 Projetos em destaque
-
-<div align="center">
-
-<a href="https://github.com/RayaneF03">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RayaneF03&repo=agrofuturo-2026&theme=tokyonight&hide_border=true" alt="Agrofuturo"/>
-</a>
-
-</div>
-
 ### 💜 Alguns projetos e experiências
 
 - **NERV:** Plataforma de monitoramento e acompanhamento de saúde ocupacional, desenvolvida como proposta de inovação para o Desafio Sicredi 2026.
@@ -174,14 +164,6 @@ Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RayaneF03&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayaneF03&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
-
 </div>
 
 ### 🔥 Minha sequência de contribuições
@@ -189,14 +171,6 @@ Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma
 <div align="center">
 
 <img width="75%" src="https://streak-stats.demolab.com?user=RayaneF03&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
-
-</div>
-
-### 📈 Gráfico de contribuições
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RayaneF03&bg_color=1A1428&color=C4A7FF&line=9B7EBD&point=E5D5FF&area=true&hide_border=true" width="100%" alt="Gráfico de atividades do GitHub"/>
 
 </div>
 
