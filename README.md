@@ -1,15 +1,17 @@
+
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1428,35:49316B,70:9B7EBD,100:E5D5FF&height=180&section=header&text=rayane%20fernanda&fontSize=36&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=technology%20%E2%80%A2%20design%20%E2%80%A2%20creativity&descAlignY=60&descSize=14" width="100%" alt="Banner roxo de Rayane Fernanda"/>
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=C4A7FF&center=true&vCenter=true&repeat=true&width=650&height=60&lines=Full-Stack+Developer+in+training;Graphic+Designer+%26+Video+Editor;Code%2C+creativity+%26+little+dreams;Turning+ideas+into+digital+experiences" alt="Animação de apresentação"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=C4A7FF&center=true&vCenter=true&repeat=true&width=650&height=60&lines=Full-Stack+Developer+in+training;Graphic+Designer+%26+Video+Editor;Creative+Developer;Technology+%2B+Creativity+%E2%9C%A8;Turning+ideas+into+digital+experiences" alt="Animação de apresentação"/>
 
   <br/>
 
   <img src="https://img.shields.io/badge/SESI%20%2B%20SENAI-Student-9B7EBD?style=for-the-badge&labelColor=1A1428" alt="Estudante SESI e SENAI"/>
   <img src="https://img.shields.io/badge/She-Creates-C4A7FF?style=for-the-badge&labelColor=1A1428" alt="She Creates"/>
+  <img src="https://img.shields.io/badge/Creative%20Developer-Technology%20%26%20Design-E5D5FF?style=for-the-badge&labelColor=1A1428" alt="Creative Developer"/>
 
 </div>
 
@@ -21,14 +23,15 @@ Olá! Sou estudante de **Desenvolvimento de Sistemas pelo SESI/SENAI**, apaixona
 
 Gosto de transformar ideias em projetos funcionais, unindo **programação, criatividade e design** para desenvolver soluções modernas, intuitivas e visualmente agradáveis.
 
-Atualmente, estou aprimorando minhas habilidades em desenvolvimento web, aplicações Full-Stack, banco de dados, design gráfico, UI/UX e edição de vídeos. Também trabalho com criação de identidades visuais, materiais digitais e lojas virtuais.
+Atualmente, estou aprimorando minhas habilidades em desenvolvimento web, aplicações Full-Stack, banco de dados, design gráfico, UI/UX, inteligência artificial e edição de vídeos. Também trabalho com criação de identidades visuais, materiais digitais e personalização de lojas virtuais.
 
 Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma experiência agradável, resolver problemas e transmitir sua identidade.
 
-- 💻 Estudando e desenvolvendo projetos de software.
+- 💻 Desenvolvendo projetos e aplicações web.
 - 🎨 Criando identidades visuais e experiências digitais.
 - 🛍️ Trabalhando com lojas virtuais e e-commerce.
-- 🎬 Explorando a criatividade por meio da edição de vídeos.
+- 🤖 Explorando ferramentas de inteligência artificial.
+- 🎬 Editando vídeos e produzindo conteúdos audiovisuais.
 - 🌱 Aprendendo constantemente e buscando novos desafios.
 
 ---
@@ -39,13 +42,14 @@ Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma
 
 | 💻 Tecnologia | 🎨 Criatividade |
 |:---:|:---:|
-| Desenvolvimento Web | Design Gráfico |
+| Desenvolvimento Full-Stack | Design Gráfico |
 | Front-end e Back-end | Identidade Visual |
 | Aplicações ASP.NET MVC | UI/UX Design |
 | Banco de Dados | Social Media Design |
-| Versionamento com Git | Edição de Vídeos |
-| Projetos com APIs | Prototipação de Interfaces |
+| Integração de APIs | Edição de Vídeos |
+| Versionamento com Git | Prototipação de Interfaces |
 | E-commerce e Lojas Virtuais | Criação de Conteúdo Digital |
+| Inteligência Artificial | Design para Experiências Digitais |
 
 </div>
 
@@ -63,7 +67,7 @@ Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/CSHTML-512BD4?style=for-the-badge&logo=razor&logoColor=white" alt="CSHTML"/>
+<img src="https://img.shields.io/badge/CSHTML-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="CSHTML"/>
 
 </div>
 
@@ -81,7 +85,7 @@ Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma
 
 </div>
 
-### 🔧 Desenvolvimento e versionamento
+### 🔧 Desenvolvimento, IDEs e versionamento
 
 <div align="left">
 
@@ -91,6 +95,26 @@ Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+
+</div>
+
+### 🚀 Deploy, backend e infraestrutura
+
+<div align="left">
+
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+
+</div>
+
+### 🤖 Inteligência artificial e desenvolvimento com IA
+
+<div align="left">
+
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+<img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex"/>
+<img src="https://img.shields.io/badge/Google_Flow-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Flow"/>
+<img src="https://img.shields.io/badge/Base44-1A1428?style=for-the-badge&logoColor=white" alt="Base44"/>
 
 </div>
 
@@ -108,16 +132,18 @@ Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma
 
 </div>
 
-### 🛍️ E-commerce, lojas virtuais e domínios
+### 🛍️ E-commerce, lojas virtuais e gestão
 
 <div align="left">
 
 <img src="https://img.shields.io/badge/Nuvemshop-2E7D32?style=for-the-badge&logoColor=white" alt="Nuvemshop"/>
+<img src="https://img.shields.io/badge/Bling-FF6B00?style=for-the-badge&logoColor=white" alt="Bling"/>
 <img src="https://img.shields.io/badge/Registro.br-005A9C?style=for-the-badge&logoColor=white" alt="Registro.br"/>
+<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"/>
 
 </div>
 
-### 🤖 Eletrônica e computação física
+### 🔌 Eletrônica e computação física
 
 <div align="left">
 
@@ -128,13 +154,33 @@ Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma
 
 ---
 
+## 🚀 Projetos em destaque
+
+<div align="center">
+
+<a href="https://github.com/RayaneF03">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=RayaneF03&repo=agrofuturo-2026&theme=tokyonight&hide_border=true" alt="Agrofuturo"/>
+</a>
+
+</div>
+
+### 💜 Alguns projetos e experiências
+
+- **NERV:** Plataforma de monitoramento e acompanhamento de saúde ocupacional, desenvolvida como proposta de inovação para o Desafio Sicredi 2026.
+- **Agrofuturo:** Projeto voltado à tecnologia e inovação no agronegócio, com desenvolvimento de frontend e integração com backend.
+- **DevSteam:** Plataforma de jogos inspirada em lojas digitais, desenvolvida com React e Vite.
+- **Sistema de Biblioteca:** Aplicação de gerenciamento de livros, autores e empréstimos com ASP.NET MVC.
+- **TechChallenge:** Plataforma de projetos e inovação estudantil.
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=RayaneF03&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RayaneF03&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub"/>
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayaneF03&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayaneF03&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
 
 </div>
 
@@ -142,7 +188,15 @@ Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma
 
 <div align="center">
 
-  <img width="70%" src="https://streak-stats.demolab.com?user=RayaneF03&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=RayaneF03&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
+
+</div>
+
+### 📈 Gráfico de contribuições
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RayaneF03&bg_color=1A1428&color=C4A7FF&line=9B7EBD&point=E5D5FF&area=true&hide_border=true" width="100%" alt="Gráfico de atividades do GitHub"/>
 
 </div>
 
@@ -155,7 +209,8 @@ Acredito que um bom projeto vai além de funcionar: ele precisa proporcionar uma
 - 🌐 Aprimorando minhas habilidades em desenvolvimento Full-Stack.
 - 🎨 Criando identidades visuais, interfaces e materiais digitais.
 - 🛍️ Trabalhando com personalização de lojas virtuais na Nuvemshop.
-- 📚 Aprendendo novas tecnologias e boas práticas de programação.
+- 🤖 Explorando novas possibilidades com inteligência artificial.
+- 📚 Estudando tecnologias, ferramentas e boas práticas de desenvolvimento.
 
 ---
 
@@ -167,20 +222,20 @@ Se você também acredita na união entre **tecnologia, criatividade e inovaçã
 
 <div align="center">
 
-  <a href="https://github.com/RayaneF03">
-    <img src="https://img.shields.io/badge/GitHub-Meus%20projetos-181717?style=for-the-badge&logo=github" alt="Meu GitHub"/>
-  </a>
+<a href="https://github.com/RayaneF03">
+  <img src="https://img.shields.io/badge/GitHub-Meus%20projetos-181717?style=for-the-badge&logo=github" alt="Meu GitHub"/>
+</a>
 
-  <a href="https://www.linkedin.com/in/rayanefernandadossantos/">
-    <img src="https://img.shields.io/badge/LinkedIn-Vamos%20nos%20conectar-0A66C2?style=for-the-badge&logo=linkedin" alt="Meu LinkedIn"/>
-  </a>
+<a href="https://www.linkedin.com/in/rayanefernandadossantos/">
+  <img src="https://img.shields.io/badge/LinkedIn-Vamos%20nos%20conectar-0A66C2?style=for-the-badge&logo=linkedin" alt="Meu LinkedIn"/>
+</a>
 
-  <a href="mailto:rayanefsantos45@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Entre%20em%20contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Meu e-mail"/>
-  </a>
+<a href="mailto:rayanefsantos45@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Entre%20em%20contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Meu e-mail"/>
+</a>
 
-  <br/><br/>
-  
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7768E,50:BB9AF7,100:7AA2F7&height=100&section=footer" width="100%" alt="Rodapé decorativo"/>
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7768E,50:BB9AF7,100:7AA2F7&height=120&section=footer" width="100%" alt="Rodapé decorativo"/>
 
 </div>
